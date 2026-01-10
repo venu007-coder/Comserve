@@ -196,7 +196,7 @@ form.submit();
                                                 </tr>
                                                 <tr>
                                                     <td>
-                                                        <img src="images/services_img.gif" alt="service" />
+                                                        <img src="images/services_img.png" alt="service" />
                                                     </td>
                                                 </tr>
                                                 <tr>
