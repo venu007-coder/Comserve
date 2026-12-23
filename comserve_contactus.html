@@ -285,7 +285,48 @@
                                         <img src="images/dotted_ver.gif" style="padding-left: 5px; padding-right: 6px;" alt="Dotted" />
                                     </td>
                                     <td width="69%" colspan="5" valign="top" class="aboutus">
-                                        <table width="630" cellpadding="0" cellspacing="0" border="0">
+                                        <!-- Location map (shield frame) -->
+                                        <div class="contact-panel"><div class="map-shield">
+                                            <svg class="map-shield-frame" viewBox="0 0 400 440" width="400" height="440" aria-hidden="true" focusable="false">
+                                                <defs>
+                                                    <clipPath id="shieldOuter"><path d="M200 0C160 22 80 34 0 34V300C0 362 90 412 200 440C310 412 400 362 400 300V34C320 34 240 22 200 0Z" /></clipPath>
+                                                    <clipPath id="shieldInner"><path d="M200 13C160 32 84 43 9 43V300C9 356 96 403 200 430C304 403 391 356 391 300V43C316 43 240 32 200 13Z" /></clipPath>
+                                                </defs>
+                                                <g clip-path="url(#shieldOuter)">
+                                                    <path fill="#0066cc" d="M0 0H200V220H0ZM200 220H400V440H200Z" />
+                                                    <path fill="#e60000" d="M200 0H400V220H200ZM0 220H200V440H0Z" />
+                                                </g>
+                                                <g clip-path="url(#shieldInner)">
+                                                    <path fill="#ffffff" d="M0 0H400V440H0Z" />
+                                                    <path fill="#0066cc" d="M0 310H200V440H0Z" />
+                                                    <path fill="#e60000" d="M200 310H400V440H200Z" />
+                                                </g>
+                                            </svg>
+                                            <div class="map-shield-view" id="mapView">
+                                                <iframe src="https://maps.google.com/maps?q=12.9201055,80.1293533&amp;z=16&amp;hl=en&amp;output=embed" width="376" height="295" frameborder="0" title="Map showing the Comserve office in East Tambaram, Chennai" allowfullscreen="allowfullscreen"></iframe>
+                                                <button type="button" class="map-shield-cover" id="mapCover" style="display:none;">
+                                                    <img src="images/company_mini_logo.png" alt="" width="45" height="52" />
+                                                    <span>Click to move the map</span>
+                                                </button>
+                                            </div>
+                                            <div class="map-shield-base">
+                                                <a class="map-directions" href="https://www.google.com/maps/dir/?api=1&amp;destination=12.9201055,80.1293533" target="_blank" rel="noopener">Get directions</a>
+                                                <a class="map-larger" href="https://www.google.com/maps/search/?api=1&amp;query=12.9201055,80.1293533" target="_blank" rel="noopener">View larger map</a>
+                                            </div>
+                                        </div>
+                                        <script type="text/javascript">
+                                            /* The logo pin marks the office until the visitor clicks to use the map. */
+                                            (function () {
+                                                var cover = document.getElementById('mapCover');
+                                                cover.style.display = 'block';
+                                                cover.onclick = function () {
+                                                    cover.style.display = 'none';
+                                                    document.getElementById('mapView').getElementsByTagName('iframe')[0].focus();
+                                                };
+                                            })();
+                                        </script>
+                                        <!-- Location map ends -->
+                                        <table width="215" class="contact-details" cellpadding="0" cellspacing="0" border="0">
                                             <tr>
                                                 <td height="15px;">
                                                 </td>
@@ -321,6 +362,7 @@
                                                 </td>
                                             </tr>
                                         </table>
+                                        </div>
                                     </td>
                                 </tr>
                             </table>

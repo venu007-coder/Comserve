@@ -296,3 +296,40 @@ text-decoration:none;
 }
 
 /* Footer */
+
+/* Contact page map */
+.contact-panel{ width:630px; overflow:hidden;
+}
+.map-shield{ position:relative; float:right; width:400px; height:440px; margin:15px 0 15px 0; text-align:center;
+}
+.map-shield-frame{ position:absolute; left:0; top:0; display:block;
+}
+.map-shield-view{ position:absolute; left:12px; top:13px; width:376px; height:295px; overflow:hidden; background:#e1f0fc; clip-path:path('M188 3.5C148 22 72 33 0 33V295H376V33C304 33 228 22 188 3.5Z');
+}
+.map-shield-view iframe{ display:block; border:0;
+}
+/* Stops above the bottom edge so Google's credits stay visible and clickable */
+.map-shield-cover{ position:absolute; left:0; top:0; width:376px; height:271px; margin:0; padding:0; border:0; background:transparent; cursor:pointer;
+}
+/* Tip of the logo sits on the office location, the centre of the map */
+.map-shield-cover img{ position:absolute; left:165px; top:97px; clip-path:polygon(48% 1%, 64% 8%, 93% 14%, 92% 50%, 84% 72%, 70% 87%, 48% 98%, 27% 87%, 13% 72%, 5% 50%, 3% 14%, 32% 8%);
+}
+.map-shield-cover span{ position:absolute; right:8px; top:41px; padding:5px 9px; background:#ffffff; border:#017be3 1px solid; color:#004f9e; font-family:Arial, Helvetica, sans-serif; font-size:12px; line-height:14px;
+}
+.map-shield-cover:hover span{ background:#e1f0fc;
+}
+.map-shield-cover:focus-visible{ outline:#004f9e 3px solid; outline-offset:-3px;
+}
+.map-shield-base{ position:absolute; left:80px; top:326px; width:240px;
+}
+a.map-directions{ display:block; width:150px; margin:0 auto; background:#ffffff; color:#004f9e; font-family:Arial, Helvetica, sans-serif; font-size:14px; font-weight:bold; line-height:34px; text-decoration:none;
+}
+a.map-directions:hover{ background:#e1f0fc; color:#000000;
+}
+a.map-larger{ display:inline-block; margin-top:6px; color:#ffffff; font-family:Arial, Helvetica, sans-serif; font-size:12px;
+}
+.map-shield-base a:focus-visible{ outline:#ffffff 2px solid; outline-offset:2px;
+}
+.contact-details{ text-align:left;
+}
+/* Contact page map ends */
